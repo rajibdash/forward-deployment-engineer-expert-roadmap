@@ -85,19 +85,19 @@ In detail, Forward-deployed engineers (FDEs) are software engineers who work dir
 
 ---
 
-## 4. Engagement Lifecycle & Day-to-Day Execution
+## 4. Customer Engagement Lifecycle & Day-to-Day Execution
 
-A typical high-impact FDE customer engagement follows a structured 4-stage loop:
+A typical highly impact FDE customer engagement follows a structured 4-stage loop:
 
 1. **Week 1–2 | Embedded Discovery & Data Audit**
    - Shadow frontline operators to map actual decision workflows (not just what executives think happens).
-   - Audit source systems (Snowflake, Databricks, SharePoint, SAP, Postgres) for schema quality, latency, and access controls.
+   - Audit data source systems (Snowflake, Databricks, SharePoint, SAP, Postgres) for schema quality, latency, and access controls.
    - Define a razor-sharp **Minimum Viable Deployment (MVD)** with agreed success metrics.
-2. **Week 3–6 | Iterative Build & Eval Harness Setup**
-   - Build ingestion pipelines, chunking/indexing strategies, and tool-calling workflows.
-   - Create a 50–200 example golden evaluation dataset with customer subject matter experts (SMEs).
-   - Ship weekly live demos to validate precision, recall, latency, and UI ergonomics.
-3. **Week 7–10 | Security Hardening & Production Rollout**
+2. **Week 3–6 | Iterative Build & Evaluate Harness Setup**
+   - Build data ingestion pipelines, chunking/indexing strategies, and AI tool calling workflows.
+   - Create a 50–200 example golden evaluation dataset with customer subject matter experts (SMEs) consultation.
+   - Ship weekly live demos to validate precision, accuracy, recall, latency, and UI ergonomics.
+3. **Week 7–10 | Security Hardening (OS/RU) & Production Rollout**
    - Pass customer InfoSec review (pen-testing, IAM least privilege, PII redaction, audit trails).
    - Configure OpenTelemetry tracing, token/cost budgets, fallback routing, and alerting.
    - Launch to initial production cohort with human-in-the-loop verification.
