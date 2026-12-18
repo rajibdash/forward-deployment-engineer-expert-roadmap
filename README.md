@@ -6,7 +6,7 @@
 
 # Forward Deployment Engineer (FDE) — AI & Enterprise Data Platform Playbook, Roadmap & Hiring Kit
 
-> **Repository Guide:** An end-to-end engineering handbook, interactive career roadmap, leveling rubric, starter repository template, and technical interview guide for **Forward Deployment Engineers (FDEs)** specializing in **Enterprise AI, LLM Systems, and Modern Data Platforms**.</br>
+> **Repository Guide:** An end-to-end engineering handbook, interactive career roadmap, leveling rubric, starter repository template, and technical interview guide for **Forward Deployment Engineers (FDEs)** specializing in **Enterprise AI, LLM Systems, and Modern Data Platforms/connectors** (Snowflake, Databricks, SharePoint, AWS Bedrock).</br>
 > Author: Rajib Dash
 
 [![Role: Forward Deployment Engineer](https://img.shields.io/badge/Role-Forward%20Deployment%20Engineer-blue.svg)](#1-role-overview)
