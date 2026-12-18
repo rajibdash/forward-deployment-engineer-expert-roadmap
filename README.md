@@ -318,28 +318,28 @@ Almost every FDE engagement follows the same path. This roadmap is ordered to ma
 
 | Phase | What the FDE does | Steps in this roadmap |
 | --- | --- | --- |
-| Discover | Understand the customer problem, define what success looks like | Step 0 |
-| Learn the toolbox | Know what AI can and cannot do, and why | Step 1, Step 2, Step 3 |
-| Prototype | Build a working demo on the customer's data in days, not months | Step 4, Step 5, Step 6, Step 7 |
+| Problem Discover | Understand the customer problem, define what success looks like | Step 0 |
+| Learn the AI toolbox | Know what AI can and cannot do, and why | Step 1, Step 2, Step 3 |
+| Prototype | Build a working demo on the customer's data in days, not months (Shorter response window) | Step 4, Step 5, Step 6, Step 7 |
 | Prove value | Measure quality with evals, show the numbers | Step 8 |
 | Harden | Make it safe, secure, fast, and affordable | Step 9, Step 10, Step 11 |
-| Deploy | Design the full system and choose where it runs | Step 12 |
-| Ship a real use case | See every idea come together in one production system | Step 13 |
+| Deploy | Design the full system and choose target profile, where it runs | Step 12 |
+| Ship a real usecase | See every idea come together in one production system | Step 13 |
 
 ### How to Use This Below Roadmap in steps
 
-This roadmap is designed so that anyone can follow it in the given order, even without any prior background in AI.
+This FDE roadmap is designed so that anyone can follow it in the given order, even without any prior background in AI.
 
 - Follow the steps in order. Each step builds on top of the previous one.
 - Inside each step, read the blogs in the given order. Every blog explains one concept in simple words with examples.
 - Wherever we have a video for the same topic, it is listed right below the blog. Read the blog, then watch the video, or the other way around.
-- After every step, ask yourself: "If a customer asked me about this tomorrow, could I explain it and make a decision?" If yes, move on.
+- After every step, ask yourself: "If a customer asked me about this tomorrow, could I be able to explain it and make a decision?" If yes, move on.
 - Every blog is free to read and is written for beginners. No jargon. No assumptions.
 
 ### Step 0: Must Know
 
 Here, before jumping into the full details, we must know the six areas that come up 
-in every AI Product Engineering conversation:
+in every AI Powered Product Engineering conversation:
 
 - LLMs
 - RAG
