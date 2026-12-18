@@ -68,18 +68,20 @@ In detail, Forward-deployed engineers (FDEs) are software engineers who work dir
 
 ---
 
-## 3. Core Pillars of an Expert AI/Data FDE
+## 3. Core Pillars of an Expert AI/Data FDE in Domain
 
 1. **Data-First Pragmatism**
    - Recognizing that 80% of enterprise AI/analytics failures stem from bad data ingestion, broken permissions, or missing context—not model weights.
 2. **Evaluation-Driven AI Engineering**
-   - Refusing to rely on "vibe checks." Building automated golden datasets, deterministic guardrails, and LLM-as-a-judge pipelines before deploying to production.
+   - Refusing to rely on "vibe checks." Building automated golden datasets, deterministic guardrails, and LLM-as-a-judge pipelines before deploying to production environment(operational).
 3. **Zero-Trust & Regulated Environment Mastery**
    - Designing architectures that respect VPC peering, PrivateLink, customer-managed encryption keys (CMEK), RBAC/ABAC document-level permissions, and air-gapped/on-prem constraints.
 4. **Rapid Full-Stack Prototyping**
    - Standing up functional operator workflows (React/Next.js or Python UIs) in days so domain experts can validate outputs and provide human-in-the-loop (HITL) feedback immediately.
 5. **Product Leverage & Upstream Synthesis**
    - Turning repeated customer workarounds into generalized platform connectors, SDK primitives, or core product RFCs.
+6. **Strong Feedback Loop**
+   - Expert or strong enough to collect feedback loop informations so accurately then final solution will be robust before delivery to production.
 
 ---
 
