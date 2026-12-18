@@ -312,7 +312,7 @@ if __name__ == "__main__":
 
 ---
 
-### The FDE Engagement Lifecycle with Client
+### The FDE Engagement Lifecycle with Client or Customer
 
 Almost every FDE engagement follows the same path. This roadmap is ordered to match it.
 
@@ -326,7 +326,7 @@ Almost every FDE engagement follows the same path. This roadmap is ordered to ma
 | Deploy | Design the full system and choose target profile, where it runs | Step 12 |
 | Ship a real usecase | See every idea come together in one production system | Step 13 |
 
-### How to Use This Below Roadmap in steps
+### How to Use This Below Roadmap in steps?
 
 This FDE roadmap is designed so that anyone can follow it in the given order, even without any prior background in AI.
 
@@ -339,23 +339,24 @@ This FDE roadmap is designed so that anyone can follow it in the given order, ev
 ### Step 0: Must Know
 
 Here, before jumping into the full details, we must know the six areas that come up 
-in every AI Powered Product Engineering conversation:
+in every *AI Powered Product Engineering* conversation:
 
 - LLMs
 - RAG
 - MCP
-- Agent
+- Agent Ops
 - Fine-tuning
 - Quantization
 
 Learn about all six in one video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk)
 
-As an FDE, the above mentioned areas will come up in our very first customer meeting. 
+As a FDE, the above mentioned areas will come up in our very first customer meeting/synch. 
 Customers will ask: 
 - "Should we use RAG or fine-tuning?",
 - "Can an agent do this for us?",
 - "Can we run the model on our own servers?".
-Now, we visualize the larger view and prerequisites.
+
+Now, we visualize the larger view and prerequisites before start work as FDE.
 
 In the next steps, we will learn each of these in depth, one concept at a time, 
 so that we can answer these questions with confidence to customer/client.
