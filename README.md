@@ -102,16 +102,16 @@ A typical highly impact FDE customer engagement follows a structured 4-stage loo
    - Configure OpenTelemetry tracing, token/cost budgets, fallback routing, and alerting.
    - Launch to initial production cohort with human-in-the-loop verification.
 4. **Week 11+ | Handover, Expansion & Upstream Contribution**
-   - Train customer platform engineers, deliver runbooks, and transition steady-state operations.
-   - Identify adjacent high-ROI use cases for account expansion and upstream reusable modules to core engineering.
+   - Train customer platform engineers, deliver runbooks, and transition steady state operations.
+   - Identify adjacent high ROI (Return-Of-Investment) usecases for account expansion and define upstream reusable modules to core engineering.
 
 ---
 
 ## 5. Career Progression & Skill Roadmap (Interactive Tracker)
 
-Use this checklist to track personal skill progression or structure an internal FDE enablement program.
+Use this below checklist to track personal skills progression or structure an internal FDE enablement program or workshops.
 
-### Phase 1: Core Software & Data Engineering Foundation
+### Phase 1: Core Engineering RAN Software & Data Engineering Foundation
 *Goal: Write clean, testable production software and manipulate complex enterprise datasets fluently.*
 
 - [ ] **Production Python & TypeScript:** Master async programming (`asyncio`), strong typing (`Pydantic`, TypeScript strict mode), and API frameworks (`FastAPI`, `Node.js`).
@@ -120,7 +120,7 @@ Use this checklist to track personal skill progression or structure an internal 
 - [ ] **API Resilience:** Implement idempotency, exponential backoff, rate-limit handling, webhook verification, and cursor-based pagination.
 - [ ] **Software Hygiene:** Enforce automated testing (`pytest`, `Playwright`), linting, structured logging, and Git CI/CD workflows (`GitHub Actions`).
 
-### Phase 2: Cloud, Security & Enterprise Deployment Mastery
+### Phase 2: Cloud Platform, Security & Enterprise Deployment Expertise
 *Goal: Deploy, secure, and debug workloads inside strict enterprise cloud and hybrid networks.*
 
 - [ ] **Containers & Kubernetes:** Author multi-stage `Dockerfiles` and deploy/troubleshoot workloads on `Kubernetes` (`Helm`, `kubectl`, ingress controllers, pod resource limits, network policies).
@@ -129,7 +129,7 @@ Use this checklist to track personal skill progression or structure an internal 
 - [ ] **Infrastructure as Code (IaC):** Provision reproducible customer environments using `Terraform` or `Pulumi`.
 - [ ] **Deep Observability:** Instrument distributed traces and metrics via `OpenTelemetry`, `Prometheus`, `Grafana`, or `Datadog` to diagnose latency bottlenecks fast.
 
-### Phase 3: Production AI, RAG & Agentic Systems
+### Phase 3: Production AI, RAG & Agentic Systems (AI-RAN Solutions)
 *Goal: Architect reliable, measurable, and cost-efficient AI workflows that survive enterprise scrutiny.*
 
 - [ ] **Hybrid Retrieval & Indexing:** Design production RAG combining dense vector search, sparse lexical search (`BM25`), metadata filtering, and cross-encoder reranking.
