@@ -64,7 +64,7 @@ In detail, Forward-deployed engineers (FDEs) are software engineers who work dir
 | **Data Reality Check** | Works directly with messy, real-world customer PII, ERPs, and documents. | Works with benchmark datasets, synthetic data, and platform telemetry. | Works with sanitized sample datasets during pre-sales trials. |
 | **Feedback Loop** | Daily/weekly iteration directly alongside domain operators and CTOs. | Quarterly roadmap cycles driven by PMs and aggregate usage metrics. | Deal-cycle driven; hands off to post-sales engineering after signature. |
 | **Primary Risk** | Building one-off "heroic" custom code that cannot be maintained or scaled. | Building features detached from real enterprise deployment bottlenecks. | Over-promising capabilities without accounting for messy data integration. |
-| **Challenges Handle** | Maintains challenges minimization or reduction list before and after solution integration, evaluates score | Measures the depth of challenege and build the scalable solution | Prepares the technical evaluation of the solution on the table and plan accordingly upto delivery then release. |
+| **Challenges Handle** | Maintains challenges minimization or reduction list before and after solution integration, evaluates score. | Measures the depth of each challenge and build the scalable solution. | Prepares the technical evaluation of the solution on the table and plan accordingly upto delivery then release. |
 
 ---
 
