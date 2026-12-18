@@ -347,11 +347,15 @@ in every AI Product Engineering conversation:
 
 Learn about all six in one video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk)
 
-As an FDE, these six words will come up in our very first customer meeting. 
-Customers will ask: "Should we use RAG or fine-tuning?", "Can an agent do this for us?", 
-"Can we run the model on our own servers?". Now, we know the big picture. 
+As an FDE, the above mentioned areas will come up in our very first customer meeting. 
+Customers will ask: 
+- "Should we use RAG or fine-tuning?",
+- "Can an agent do this for us?",
+- "Can we run the model on our own servers?".
+Now, we visualize the larger view and prerequisites.
+
 In the next steps, we will learn each of these in depth, one concept at a time, 
-so that we can answer these questions with confidence.
+so that we can answer these questions with confidence to customer/client.
 
 ### Step 1: AI and Machine Learning Essential Materials
 
