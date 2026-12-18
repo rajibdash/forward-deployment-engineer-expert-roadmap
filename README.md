@@ -60,10 +60,11 @@ In detail, Forward-deployed engineers (FDEs) are software engineers who work dir
 | Dimension | Forward Deployment Engineer (FDE) | Core Platform / ML Engineer | Solutions Architect / Sales Engineer |
 | :--- | :--- | :--- | :--- |
 | **Primary Mandate** | Ship production AI/data workflows that solve concrete customer KPIs. | Build scalable core models, orchestration engines, and platform APIs. | Win technical evaluations and design reference architectures pre-sale. |
-| **Code & Ownership** | Owns end-to-end customer pipelines, evals, integrations, and custom UIs. | Owns multi-tenant core services, SDKs, and foundational infrastructure. | Builds lightweight demos, PoCs, and RFP responses; rarely owns prod. |
-| **Data Reality** | Works directly with messy, real-world customer PII, ERPs, and documents. | Works with benchmark datasets, synthetic data, and platform telemetry. | Works with sanitized sample datasets during pre-sales trials. |
+| **Product Code & Ownership** | Owns E2E customer pipelines, evaluations, integrations, and custom UIs. | Owns multi-tenant core services, SDKs, and foundational infrastructure. | Builds lightweight demos, PoCs, and RFP responses; rarely owns prod. |
+| **Data Reality Check** | Works directly with messy, real-world customer PII, ERPs, and documents. | Works with benchmark datasets, synthetic data, and platform telemetry. | Works with sanitized sample datasets during pre-sales trials. |
 | **Feedback Loop** | Daily/weekly iteration directly alongside domain operators and CTOs. | Quarterly roadmap cycles driven by PMs and aggregate usage metrics. | Deal-cycle driven; hands off to post-sales engineering after signature. |
 | **Primary Risk** | Building one-off "heroic" custom code that cannot be maintained or scaled. | Building features detached from real enterprise deployment bottlenecks. | Over-promising capabilities without accounting for messy data integration. |
+| **Challenges Handle** | Maintains challenges minimization or reduction list bofore and after solution integration, evaluate score | Measure the depth of challenege and build the scalable solution | Prepare the technical evaluation of the solution on the table and plan accordigly upto delivery then release. |
 
 ---
 
