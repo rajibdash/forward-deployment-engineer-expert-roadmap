@@ -12,6 +12,7 @@
 [![Role: Forward Deployment Engineer](https://img.shields.io/badge/Role-Forward%20Deployment%20Engineer-blue.svg)](#1-role-overview)
 [![Domain: AI & Data Platforms](https://img.shields.io/badge/Domain-AI%20%26%20Data%20Platforms-purple.svg)](#6-domain-specific-tech-stack--tooling)
 [![Level: L4 to Staff/Principal](https://img.shields.io/badge/Level-Mid%20to%20Staff%20FDE-green.svg)](#5-career-progression--skill-roadmap-interactive-tracker)
+[![Claude FDE](https://img.shields.io/badge/Claude-FDE-orange.svg)](https://anthropic-partners.skilljar.com/path/claude-fde)
 
 ---
 
